@@ -2,3 +2,4 @@
 /cli/
 /downloads/
 /verified/
+__pycache__/

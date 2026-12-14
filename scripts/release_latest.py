@@ -59,7 +59,7 @@ def main():
         return
     if release:
         subprocess.run(
-            ["gh", "release", "delete", tag, "--repo", repository, "--yes"],
+            ["gh", "release", "delete", tag, "--repo", repository, "--yes", "--cleanup-tag"],
             check=True,
         )
 
