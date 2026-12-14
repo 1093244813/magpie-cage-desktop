@@ -11,8 +11,9 @@ tag, downloads both Linux desktop executables, verifies the upstream
 - `magpie-<version>-linux-arm64.tar.gz`
 - `release-assets.json`
 
-The plugin resolver reads `releases/latest/download/release-assets.json`, so a
-new upstream release is picked up without rebuilding the plugin.
+The plugin resolver reads the latest tag from `releases.atom` and then that
+release's `release-assets.json`, so a new upstream release is picked up without
+rebuilding the plugin.
 
 To run the same flow locally:
 
